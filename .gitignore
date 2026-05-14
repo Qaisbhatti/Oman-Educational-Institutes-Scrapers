@@ -36,5 +36,8 @@ pagination_api.json
 # Archives
 *.zip
 
+# Resumable scraper progress file (intermediate)
+schools_scraped.json
+
 # Claude
 .claude/
