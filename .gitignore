@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+
+# Cached HTTP responses / debug snapshots
+page.html
+detail.html
+map_sample.html
+res.json
+pagination_api.json
+
+# Archives
+*.zip
+
+# Claude
+.claude/
